@@ -14,7 +14,6 @@
   "dependencies": {
     "@anthropic-ai/sdk": "^1.8.0",
     "@auth/drizzle-adapter": "^1.11.3",
-    "@ducanh2912/next-pwa": "^10.2.9",
     "@libsql/client": "^0.17.0",
     "@tiptap/extension-image": "^3.32.0",
     "@tiptap/extension-placeholder": "^3.32.0",
